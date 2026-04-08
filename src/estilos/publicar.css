@@ -1,0 +1,169 @@
+/* ==========================================================================
+   ESTILO PUBLICAR INMUEBLE - EXACTO A LA IMAGEN (DARK THEME)
+   ========================================================================== */
+
+.publicar-container {
+    background-color: #121212; /* Fondo negro profundo */
+    min-height: 100vh;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ENCABEZADO AZUL ACERO */
+.display-titulo {
+    background-color: #5d8aa8; /* Color azul acero de la imagen */
+    padding: 2rem 4rem;
+    margin: 0;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2.2rem;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+/* FORMULARIO */
+.form-publicar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 4rem 4rem 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas como en la imagen */
+    gap: 3rem;
+}
+
+/* Ajuste de secciones para el grid */
+.form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* TÍTULOS DE SECCIÓN (Ubicación, Información, etc.) */
+.section-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* INPUTS Y SELECTS ESTILO DARK */
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    color: #888; /* Gris tenue como en la imagen */
+    margin-bottom: 0.5rem;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    background-color: #222222; /* Fondo gris muy oscuro */
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 0.8rem;
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.form-group input::placeholder, 
+.form-group textarea::placeholder {
+    color: #555;
+}
+
+/* FILAS DE INPUTS PEQUEÑOS (Habitaciones, Baños, Garage) */
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+/* CHECKBOX ADMINISTRACIÓN */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.checkbox-container input {
+    width: auto;
+}
+
+/* ÁREA DE CARGA DE FOTOS (DRAG & DROP) */
+.upload-box {
+    border: 2px dashed #444; /* Borde punteado de la imagen */
+    border-radius: 12px;
+    padding: 3rem;
+    text-align: center;
+    background-color: #1a1a1a;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.upload-box:hover {
+    border-color: #5d8aa8;
+}
+
+.btn-upload {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #ffffff;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.upload-info {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* TEXTAREA DESCRIPCIÓN */
+textarea {
+    resize: none;
+    min-height: 150px;
+}
+
+.char-count {
+    text-align: right;
+    font-size: 0.75rem;
+    color: #555;
+    margin-top: 0.3rem;
+}
+
+/* BOTÓN PUBLICAR (EL QUE ESTÁ AL FINAL) */
+.btn-submit-main {
+    grid-column: 1 / span 2; /* Ocupa las dos columnas */
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #444;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 2rem;
+}
+
+.btn-submit-main:hover {
+    background-color: #444444;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .form-publicar {
+        grid-template-columns: 1fr;
+        padding: 0 2rem 2rem 2rem;
+    }
+    
+    .btn-submit-main {
+        grid-column: 1;
+    }
+}

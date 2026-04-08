@@ -1,0 +1,138 @@
+/* ==========================================================================
+   HEADER (Barra de Navegación)
+   ========================================================================== */
+.header {
+  /* Gradiente elegante de azul a morado */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1rem 0;
+  
+  /* Mantiene el menú siempre visible al hacer scroll */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  
+  /* Sombra sutil para dar profundidad */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between; /* Logo a la izquierda, menú a la derecha */
+  align-items: center;
+  flex-wrap: wrap; /* Permite que el menú baje si la pantalla es muy pequeña */
+}
+
+.logo a {
+  text-decoration: none;
+  color: white;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.logo span {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+.nav-menu {
+  display: flex;
+  gap: 1.5rem; /* Espaciado entre botones */
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s; /* Animación suave al pasar el mouse */
+}
+
+.nav-link:hover {
+  opacity: 0.8;
+}
+
+/* BOTONES ESPECIALES EN NAVBAR */
+.btn-registro, .btn-logout {
+  background: rgba(255,255,255,0.2); /* Fondo semi-transparente */
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.usuario-info {
+  font-size: 0.9rem;
+  background: rgba(255,255,255,0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 20px; /* Forma de píldora */
+}
+
+.btn-logout:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* ==========================================================================
+   FOOTER (Pie de Página)
+   ========================================================================== */
+.footer {
+  background: #2c3e50; /* Color oscuro sólido para contraste */
+  color: white;
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+.footer-container {
+  text-align: center;
+}
+
+.footer-info p {
+  margin: 0.5rem 0;
+}
+
+/* 
+   BOTONES DE CONTACTO (En las Tarjetas de Inmuebles)
+ */
+.botones-contacto {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-contactar, .btn-llamar, .btn-whatsapp {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: bold;
+  /* Animación de elevación */
+  transition: transform 0.2s, background 0.2s;
+}
+
+/* COLORES DE MARCA PARA CONTACTO */
+.btn-contactar {
+  background: #3498db; /* Azul */
+  color: white;
+}
+
+.btn-llamar {
+  background: #2ecc71; /* Verde */
+  color: white;
+}
+
+.btn-whatsapp {
+  background: #25D366; /* Verde oficial de WhatsApp */
+  color: white;
+}
+
+/* EFECTO HOVER: Los botones suben un poco al pasar el mouse */
+.btn-contactar:hover, .btn-llamar:hover, .btn-whatsapp:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1); /* Brilla un poco más */
+}

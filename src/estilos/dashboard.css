@@ -1,0 +1,117 @@
+/* ==========================================================================
+   DASHBOARD DE GESTIÓN (Vista de Tabla)
+   ========================================================================== */
+
+.dashboard-container {
+  max-width: 1200px; /* Ancho máximo para que no se estire demasiado en monitores grandes */
+  margin: 2rem auto; /* Centra el contenedor y da espacio arriba/abajo */
+  padding: 0 20px;
+}
+
+.dashboard-container h1 {
+  margin-bottom: 2rem;
+  color: #333;
+  font-weight: 700;
+}
+
+/* CONTENEDOR DE LA TABLA:
+   Usamos overflow-x: auto para que si la tabla es muy ancha, 
+   aparezca una barra de desplazamiento lateral solo en la tabla.
+*/
+.tabla-gestion {
+  overflow-x: auto; 
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse; /* Elimina el espacio entre los bordes de las celdas */
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee; /* Línea divisoria sutil entre filas */
+}
+
+th {
+  background: #f8f9fa; /* Fondo gris muy claro para el encabezado */
+  font-weight: 600;
+  color: #555;
+}
+
+/* EFECTO DE FILA: Resalta la fila donde el usuario tiene el mouse */
+tr:hover {
+  background: #f8f9fa;
+}
+
+/* BADGES DE ESTADO (Activo / Inactivo):
+   Dan una señal visual rápida del estado del inmueble.
+*/
+.estado-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.estado-badge.activo {
+  background: #d4edda; /* Verde claro */
+  color: #155724;      /* Verde oscuro */
+}
+
+.estado-badge.inactivo {
+  background: #f8d7da; /* Rojo claro */
+  color: #721c24;      /* Rojo oscuro */
+}
+
+/* COLUMNA DE ACCIONES:
+   Alinea los botones de Editar y Eliminar de forma horizontal.
+*/
+.acciones {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-editar, .btn-eliminar {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn-editar {
+  background: #3498db; /* Azul */
+  color: white;
+}
+
+.btn-eliminar {
+  background: #e74c3c; /* Rojo */
+  color: white;
+}
+
+.btn-editar:hover, .btn-eliminar:hover {
+  transform: translateY(-2px); /* Pequeño salto al pasar el mouse */
+  filter: brightness(1.1);
+}
+
+/* ==========================================================================
+   DISEÑO RESPONSIVO (Tablets y Celulares)
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* En pantallas pequeñas, ponemos un botón debajo del otro para ahorrar espacio */
+  .acciones {
+    flex-direction: column;
+    width: fit-content;
+  }
+  
+  /* Reducimos el relleno de las celdas para que quepa más contenido */
+  th, td {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+}

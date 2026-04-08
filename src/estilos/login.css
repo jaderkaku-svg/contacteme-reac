@@ -1,0 +1,151 @@
+/* ==========================================================================
+   ESTILO LOGIN - EXACTO A LA IMAGEN (DARK THEME)
+   ========================================================================== */
+
+.login-container {
+    min-height: 100vh;
+    background-color: #121212; /* Fondo negro profundo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10%; /* Espacio entre el formulario y el logo */
+    padding: 2rem;
+}
+
+/* LA TARJETA GRIS (IZQUIERDA) */
+.login-card {
+    background-color: #919191; /* Gris medio de la imagen */
+    padding: 2.5rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    color: #ffffff;
+}
+
+/* Ocultar el título H2 si no está en la imagen original, 
+   o ajustarlo si decides dejarlo */
+.login-card h2 {
+    display: none; 
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #f0f0f0;
+}
+
+/* INPUTS OSCUROS */
+.form-control {
+    width: 100%;
+    background-color: #3d3d3d !important; /* Gris oscuro del input */
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.8rem !important;
+    color: #ffffff !important;
+    margin-bottom: 1rem;
+}
+
+.form-control::placeholder {
+    color: #888;
+}
+
+/* TIPO DE USUARIO (Dropdown/Select similar a la imagen) */
+.tipo-usuario-options {
+    margin-bottom: 1rem;
+    color: #f0f0f0;
+    cursor: pointer;
+}
+
+/* CHECKBOX */
+.checkbox-group {
+    font-size: 0.8rem;
+    margin: 1rem 0;
+    display: flex;
+    align-items: flex-start;
+}
+
+.checkbox-group input {
+    margin-top: 3px;
+    margin-right: 10px;
+}
+
+.checkbox-group a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* BOTÓN INGRESAR (OSCURO) */
+.btn-primary {
+    background-color: #2c2c2c !important; /* Casi negro */
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.8rem !important;
+    color: white !important;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #1a1a1a !important;
+}
+
+/* ENLACE INFERIOR */
+.registro-link {
+    font-size: 0.85rem;
+    margin-top: 1.5rem;
+    color: #f0f0f0;
+}
+
+.registro-link a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   LOGO Y SLOGAN (DERECHA - SIMULADO)
+   ========================================================================== */
+
+/* Si quieres que el logo aparezca como en la imagen, 
+   puedes agregarlo al JSX o simularlo aquí */
+.login-container::after {
+    content: "🏠 \A Contactame \A Arrienda fácil vive feliz";
+    white-space: pre-wrap;
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.2;
+}
+
+/* Estilo para el Slogan del logo simulado */
+.login-container::after {
+    /* Esto es una representación visual para el ejercicio */
+    font-family: sans-serif;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .login-container {
+        flex-direction: column-reverse;
+        gap: 3rem;
+    }
+    .login-container::after {
+        font-size: 2rem;
+    }
+}
+
+
+.btn-registrarse{
+    background-color: #2c2c2c !important; /* Casi negro */
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.8rem !important;
+    color: white !important;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: background 0.3s;
+
+}

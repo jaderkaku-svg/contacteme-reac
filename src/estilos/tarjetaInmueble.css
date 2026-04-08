@@ -1,0 +1,426 @@
+/* ============================================
+   ESTILOS PARA GALERÍA DE INMUEBLES
+   Diseño basado en la imagen de referencia
+   ============================================ */
+
+/* Contenedor principal de la galería */
+.galeria-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 20px;
+}
+
+/* ============================================
+   BUSCADOR Y FILTROS
+   ============================================ */
+
+.buscador-container {
+  margin-bottom: 2rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.buscador-form {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.buscador-input {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.buscador-input:focus {
+  outline: none;
+  border-color: #ff6b35;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(255,107,53,0.1);
+}
+
+.btn-buscar {
+  padding: 0.875rem 2rem;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-buscar:hover {
+  background: #ff5722;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255,107,53,0.3);
+}
+
+.btn-limpiar {
+  padding: 0.875rem 1.5rem;
+  background: #95a5a6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-limpiar:hover {
+  background: #7f8c8d;
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   RESULTADOS INFO
+   ============================================ */
+
+.resultados-info {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.resultados-info h2 {
+  font-size: 1.8rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.resultados-info p {
+  color: #7f8c8d;
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   CONTENEDOR DE TARJETAS (GRID)
+   ============================================ */
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+/* ============================================
+   TARJETA INDIVIDUAL (CARD)
+   Diseño exacto como en la imagen
+   ============================================ */
+
+.tarjeta-inmueble {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #eef2f6;
+}
+
+.tarjeta-inmueble:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* Imagen del inmueble */
+.tarjeta-imagen {
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+  background: #f5f5f5;
+}
+
+.tarjeta-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tarjeta-inmueble:hover .tarjeta-imagen img {
+  transform: scale(1.05);
+}
+
+/* Contenido de la tarjeta */
+.tarjeta-contenido {
+  padding: 1.25rem;
+}
+
+/* Contenedor de precios */
+.precio-container {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed #e0e0e0;
+}
+
+.precio-principal {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ff6b35;
+  margin: 0;
+  display: inline-block;
+}
+
+.admin-text {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+  font-weight: 500;
+  background: #f8f9fa;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+}
+
+/* Ubicación */
+.ubicacion-texto {
+  font-size: 0.9rem;
+  color: #5a6e7c;
+  margin: 0 0 0.5rem 0;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.ubicacion-texto::before {
+  content: "📍";
+  font-size: 0.85rem;
+}
+
+/* Título del anuncio en negrita */
+.titulo-anuncio-negrita {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0.5rem 0;
+  line-height: 1.3;
+}
+
+/* Características con iconos */
+.caracteristicas-iconos {
+  display: flex;
+  gap: 1.2rem;
+  margin: 0.75rem 0;
+  padding: 0.5rem 0;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.caracteristicas-iconos span {
+  font-size: 0.85rem;
+  color: #5a6e7c;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 500;
+}
+
+/* Descripción del inmueble */
+.descripcion-texto {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #4a5568;
+  margin: 0.75rem 0;
+  text-align: justify;
+}
+
+/* Botón "Ver más detalles" */
+.btn-toggle-detalles {
+  background: none;
+  color: #ff6b35;
+  border: none;
+  padding: 0.5rem 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.btn-toggle-detalles:hover {
+  color: #ff5722;
+  text-decoration: underline;
+  transform: translateX(4px);
+}
+
+/* Separador */
+.separador-tarjeta {
+  margin: 1rem 0;
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, #e0e0e0, transparent);
+}
+
+/* ============================================
+   BOTONES DE CONTACTO (estilo imagen)
+   ============================================ */
+
+.botones-contacto {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.btn-contactar, .btn-llamar, .btn-whatsapp {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  border: none;
+}
+
+.btn-contactar {
+  background: #3498db;
+  color: white;
+}
+
+.btn-contactar:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+
+.btn-llamar {
+  background: #2ecc71;
+  color: white;
+}
+
+.btn-llamar:hover {
+  background: #27ae60;
+  transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: white;
+}
+
+.btn-whatsapp:hover {
+  background: #128C7E;
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   RESPONSIVE (MÓVIL Y TABLET)
+   ============================================ */
+
+@media (max-width: 768px) {
+  .galeria-container {
+    padding: 0 15px;
+    margin: 1rem auto;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .resultados-info h2 {
+    font-size: 1.4rem;
+  }
+
+  .buscador-form {
+    flex-direction: column;
+  }
+
+  .btn-buscar, .btn-limpiar {
+    width: 100%;
+  }
+
+  .precio-principal {
+    font-size: 1.5rem;
+  }
+
+  .tarjeta-imagen {
+    height: 180px;
+  }
+
+  .caracteristicas-iconos {
+    gap: 0.8rem;
+    flex-wrap: wrap;
+  }
+
+  .botones-contacto {
+    flex-direction: column;
+  }
+
+  .btn-contactar, .btn-llamar, .btn-whatsapp {
+    width: 100%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* ============================================
+   ESTILOS ADICIONALES PARA MEJORAR LA IMAGEN
+   ============================================ */
+
+/* Badge de estado (opcional) */
+.estado-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.estado-badge.destacado {
+  background: #fff3e0;
+  color: #ff6b35;
+}
+
+.estado-badge.nuevo {
+  background: #e3f2fd;
+  color: #2196f3;
+}
+
+/* Iconos personalizados */
+.caracteristicas-iconos span::before {
+  font-size: 1rem;
+}
+
+/* Efecto de sombra al hacer hover en botones */
+.btn-contactar:active, 
+.btn-llamar:active, 
+.btn-whatsapp:active,
+.btn-buscar:active {
+  transform: translateY(0);
+}
+
+/* Animación de carga para imágenes */
+.tarjeta-imagen img {
+  background: #f0f0f0;
+}
+
+/* Mejora de accesibilidad para pantallas táctiles */
+@media (hover: none) {
+  .btn-toggle-detalles:active {
+    opacity: 0.7;
+  }
+  
+  .tarjeta-inmueble:active {
+    transform: scale(0.98);
+  }
+}
